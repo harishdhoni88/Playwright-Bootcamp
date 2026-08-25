@@ -181,7 +181,7 @@ test("TC08 — Multiple Products + Cart Validation", async({page}) => {
     await page.locator(".cart-label").first().click({timeout:5000})
 
     const CartItem = page.locator(".cart-item-row")
-    await expect(CartItem).toHaveCount(2)
+    await expect(CartItem).toHaveCount(3)
 
     const Product1 = page.locator(".cart-item-row").filter({has: page.getByRole('link',{name:"14.1-inch Laptop"})})
     await expect(Product1).toContainText("14.1-inch Laptop")
